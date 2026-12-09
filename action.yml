@@ -1,6 +1,6 @@
 name: 'Upstream Documentation Enhancer'
 description: 'AI-powered documentation enhancer that automatically updates docs based on code changes'
-author: 'Your Name'
+author: 'Sai Arjun Madikonda (extends redhat-community-ai-tools/code-to-docs)'
 
 branding:
   icon: 'book'
